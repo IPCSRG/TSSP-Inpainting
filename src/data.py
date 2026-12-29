@@ -106,14 +106,6 @@ class Dataset(data.Dataset):
             return torch.from_numpy(mask)
 
         elif self.mask_type == 'from_file':
-            # if self.transform_opt['random_load_mask']:
-            #     index = np.random.randint(0, len(self.mask_image_files))
-            #     mask = gray_loader(self.mask_image_files[index])
-            #     if random.random() > 0.5:
-            #         mask = transFunc.hflip(mask)
-            #     if random.random() > 0.5:
-            #         mask = transFunc.vflip(mask)
-            # else:
             mask = gray_loader(self.mask_image_files[index])
 
             mask = transFunc.resize(mask, size=image_shape)
