@@ -3,7 +3,6 @@ import torch.nn as nn
 from .base_model import BaseModel
 from .network import StructureGen
 from .network import MultiDiscriminator
-# from .network import MultiDiscriminator1
 from .network import FlowGen
 from .network import SMNetwork
 from .loss import AdversarialLoss, PerceptualCorrectness, StyleLoss, PerceptualLoss
